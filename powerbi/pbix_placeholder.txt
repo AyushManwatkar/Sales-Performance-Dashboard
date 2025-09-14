@@ -1,0 +1,7 @@
+
+Power BI Desktop (.pbix) file placeholder
+
+Power BI (.pbix) files are binary files created by Power BI Desktop.
+This repository includes instructions, DAX measures and sample data so you can easily create the PBIX report yourself.
+
+If you'd like, you can import the CSVs into Power BI Desktop and follow PowerBI_instructions.md to recreate the dashboard quickly.
